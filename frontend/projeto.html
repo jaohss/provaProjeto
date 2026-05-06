@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Controle de Projetos</title>
+    <link href="https://jsdelivr.net" rel="stylesheet">
+    <link rel="stylesheet" href="projeto.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <h2 class="text-primary mb-4">Sistema de Projetos</h2>
+
+        <form id="projetoForm" class="row g-3 mb-5">
+            <div class="col-12">
+                <label class="form-label">Descrição do Projeto</label>
+                <input type="text" id="descricao" class="form-control" required>
+            </div>
+            <div class="col-md-6">
+                <label class="form-label">Data Início</label>
+                <input type="date" id="dataInicio" class="form-control" required>
+            </div>
+            <div class="col-md-6">
+                <label class="form-label">Data Fim</label>
+                <input type="date" id="dataFim" class="form-control" required>
+            </div>
+            <div class="col-12">
+                <button type="submit" class="btn btn-success px-4">Salvar Projeto</button>
+            </div>
+        </form>
+
+        <div class="table-responsive">
+            <table class="table table-hover border">
+                <thead class="table-light">
+                    <tr>
+                        <th>ID</th>
+                        <th>Descrição</th>
+                        <th>Início</th>
+                        <th>Fim</th>
+                    </tr>
+                </thead>
+                <tbody id="tabelaProjetos"></tbody>
+            </table>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
